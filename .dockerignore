@@ -1,0 +1,8 @@
+.git
+.env
+.venv
+venv
+__pycache__
+*.py[cod]
+test_temperature_collector.py
+test_temperature_api.py
